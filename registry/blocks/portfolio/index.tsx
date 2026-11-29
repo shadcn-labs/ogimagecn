@@ -88,6 +88,8 @@ export const Portfolio = ({
               flexWrap: "wrap",
               gap: "12px",
               marginTop: "32px",
+              maxHeight: "96px",
+              overflow: "hidden",
             }}
           >
             {roles.slice(0, 4).map((role) => (
@@ -96,9 +98,23 @@ export const Portfolio = ({
                 borderColor="rgba(34,211,238,0.35)"
                 color="#67e8f9"
                 key={role}
-                style={{ fontSize: "22px", padding: "8px 18px" }}
+                style={{
+                  fontSize: "20px",
+                  maxWidth: "300px",
+                  padding: "6px 16px",
+                }}
               >
-                {role}
+                <span
+                  style={{
+                    display: "block",
+                    lineClamp: 1,
+                    overflow: "hidden",
+                    textOverflow: "ellipsis",
+                    wordBreak: "break-word",
+                  }}
+                >
+                  {role}
+                </span>
               </Badge>
             ))}
           </div>
