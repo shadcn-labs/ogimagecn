@@ -100,17 +100,16 @@ export const Portfolio = ({
                 key={role}
                 style={{
                   fontSize: "20px",
-                  maxWidth: "300px",
+                  maxWidth: "260px",
                   padding: "6px 16px",
                 }}
               >
                 <span
                   style={{
                     display: "block",
-                    lineClamp: 1,
                     overflow: "hidden",
                     textOverflow: "ellipsis",
-                    wordBreak: "break-word",
+                    whiteSpace: "nowrap",
                   }}
                 >
                   {role}
