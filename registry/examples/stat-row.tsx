@@ -47,6 +47,10 @@ export const StatRowDemo = ({
       width: "100%",
     }}
   >
-    <StatRow columns={columns} divider={divider === "On"} stats={stats} />
+    <StatRow
+      columns={columns}
+      divider={divider === "On"}
+      stats={columns === 1 ? stats.slice(0, 2) : stats}
+    />
   </div>
 );
