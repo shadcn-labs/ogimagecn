@@ -8,6 +8,7 @@
     "checklist",
     "divider",
     "grid-lines",
+    "progress-bar",
     "waveform"
   ]
 }
