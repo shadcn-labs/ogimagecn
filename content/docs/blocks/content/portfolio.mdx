@@ -1,0 +1,78 @@
+---
+title: Portfolio
+description: A portfolio project Open Graph image with a title, short description, role chips, and an image panel.
+---
+
+<ComponentPreview hideCode name="portfolio" />
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ogimagecn/portfolio
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="badge" title="components/og/badge.tsx" />
+
+<ComponentSource name="divider" title="components/og/divider.tsx" />
+
+<ComponentSource name="portfolio" title="components/og/portfolio.tsx" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import { ImageResponse } from "next/og";
+
+import { Portfolio } from "@/components/og/portfolio";
+```
+
+```tsx
+export function GET() {
+  return new ImageResponse(
+    <Portfolio
+      brand="ogimagecn"
+      description="A booking platform that cut check-in time in half for 40+ cafés."
+      meta="Case study · 2026"
+      roles={["Product Design", "Frontend", "Branding"]}
+      title="Rebuilding Brewline"
+    />,
+    { width: 1200, height: 630 }
+  );
+}
+```
+
+## API Reference
+
+### Portfolio
+
+| Prop          | Type       |
+| ------------- | ---------- |
+| `title`       | `string`   |
+| `description` | `string`   |
+| `roles`       | `string[]` |
+| `meta`        | `string`   |
+| `image`       | `string`   |
+| `brand`       | `string`   |
