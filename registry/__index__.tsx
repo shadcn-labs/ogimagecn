@@ -8,6 +8,8 @@ import { Event } from "@/registry/blocks/event";
 import { eventConfig } from "@/registry/blocks/event/config";
 import { Grid } from "@/registry/blocks/grid";
 import { gridConfig } from "@/registry/blocks/grid/config";
+import { Hackathon } from "@/registry/blocks/hackathon";
+import { hackathonConfig } from "@/registry/blocks/hackathon/config";
 import { Logo } from "@/registry/blocks/logo";
 import { logoConfig } from "@/registry/blocks/logo/config";
 import { MinimalBrand } from "@/registry/blocks/minimal-brand";
@@ -85,6 +87,7 @@ const registry: Record<string, RegistryEntry> = {
   event: { Component: Event, config: eventConfig },
   grid: { Component: Grid, config: gridConfig },
   "grid-lines": { Component: GridLinesDemo, config: gridLinesDemoConfig },
+  hackathon: { Component: Hackathon, config: hackathonConfig },
   logo: { Component: Logo, config: logoConfig },
   "minimal-brand": { Component: MinimalBrand, config: minimalBrandConfig },
   owner: { Component: Owner, config: ownerConfig },
