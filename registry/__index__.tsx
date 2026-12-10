@@ -47,6 +47,10 @@ import { statConfig } from "@/registry/blocks/stat/config";
 import { Terminal } from "@/registry/blocks/terminal";
 import { terminalConfig } from "@/registry/blocks/terminal/config";
 import { AvatarDemo, avatarDemoConfig } from "@/registry/examples/avatar";
+import {
+  AvatarGroupDemo,
+  avatarGroupDemoConfig,
+} from "@/registry/examples/avatar-group";
 import { BadgeDemo, badgeDemoConfig } from "@/registry/examples/badge";
 import {
   BrandMarkDemo,
@@ -61,6 +65,22 @@ import {
   GridLinesDemo,
   gridLinesDemoConfig,
 } from "@/registry/examples/grid-lines";
+import {
+  ProgressBarDemo,
+  progressBarDemoConfig,
+} from "@/registry/examples/progress-bar";
+import {
+  SparklineDemo,
+  sparklineDemoConfig,
+} from "@/registry/examples/sparkline";
+import {
+  StarRatingDemo,
+  starRatingDemoConfig,
+} from "@/registry/examples/star-rating";
+import {
+  TerminalFrameDemo,
+  terminalFrameDemoConfig,
+} from "@/registry/examples/terminal-frame";
 import { WaveformDemo, waveformDemoConfig } from "@/registry/examples/waveform";
 import {
   WindowChromeDemo,
@@ -79,6 +99,7 @@ export interface RegistryEntry {
 // Keys are registry item names: blocks render themselves, components render a demo.
 const registry: Record<string, RegistryEntry> = {
   avatar: { Component: AvatarDemo, config: avatarDemoConfig },
+  "avatar-group": { Component: AvatarGroupDemo, config: avatarGroupDemoConfig },
   badge: { Component: BadgeDemo, config: badgeDemoConfig },
   blog: { Component: Blog, config: blogConfig },
   "brand-mark": { Component: BrandMarkDemo, config: brandMarkDemoConfig },
@@ -95,6 +116,7 @@ const registry: Record<string, RegistryEntry> = {
   photo: { Component: Photo, config: photoConfig },
   product: { Component: Product, config: productConfig },
   profile: { Component: Profile, config: profileConfig },
+  "progress-bar": { Component: ProgressBarDemo, config: progressBarDemoConfig },
   quote: { Component: Quote, config: quoteConfig },
   recipe: { Component: Recipe, config: recipeConfig },
   "shadcn-registry-1": {
@@ -124,8 +146,14 @@ const registry: Record<string, RegistryEntry> = {
   shiori: { Component: Shiori, config: shioriConfig },
   showcase: { Component: Showcase, config: showcaseConfig },
   simple: { Component: Simple, config: simpleConfig },
+  sparkline: { Component: SparklineDemo, config: sparklineDemoConfig },
+  "star-rating": { Component: StarRatingDemo, config: starRatingDemoConfig },
   stat: { Component: Stat, config: statConfig },
   terminal: { Component: Terminal, config: terminalConfig },
+  "terminal-frame": {
+    Component: TerminalFrameDemo,
+    config: terminalFrameDemoConfig,
+  },
   waveform: { Component: WaveformDemo, config: waveformDemoConfig },
   "window-chrome": {
     Component: WindowChromeDemo,
