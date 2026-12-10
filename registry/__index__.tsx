@@ -10,6 +10,8 @@ import { Grid } from "@/registry/blocks/grid";
 import { gridConfig } from "@/registry/blocks/grid/config";
 import { Logo } from "@/registry/blocks/logo";
 import { logoConfig } from "@/registry/blocks/logo/config";
+import { MinimalBrand } from "@/registry/blocks/minimal-brand";
+import { minimalBrandConfig } from "@/registry/blocks/minimal-brand/config";
 import { Owner } from "@/registry/blocks/owner";
 import { ownerConfig } from "@/registry/blocks/owner/config";
 import { Photo } from "@/registry/blocks/photo";
@@ -45,16 +47,36 @@ import { statConfig } from "@/registry/blocks/stat/config";
 import { Terminal } from "@/registry/blocks/terminal";
 import { terminalConfig } from "@/registry/blocks/terminal/config";
 import { AvatarDemo, avatarDemoConfig } from "@/registry/examples/avatar";
+import {
+  AvatarGroupDemo,
+  avatarGroupDemoConfig,
+} from "@/registry/examples/avatar-group";
 import { BadgeDemo, badgeDemoConfig } from "@/registry/examples/badge";
 import {
   BrandMarkDemo,
   brandMarkDemoConfig,
 } from "@/registry/examples/brand-mark";
+import {
+  ChecklistDemo,
+  checklistDemoConfig,
+} from "@/registry/examples/checklist";
 import { DividerDemo, dividerDemoConfig } from "@/registry/examples/divider";
 import {
   GridLinesDemo,
   gridLinesDemoConfig,
 } from "@/registry/examples/grid-lines";
+import {
+  ProgressBarDemo,
+  progressBarDemoConfig,
+} from "@/registry/examples/progress-bar";
+import {
+  SparklineDemo,
+  sparklineDemoConfig,
+} from "@/registry/examples/sparkline";
+import {
+  StarRatingDemo,
+  starRatingDemoConfig,
+} from "@/registry/examples/star-rating";
 import {
   TerminalFrameDemo,
   terminalFrameDemoConfig,
@@ -73,20 +95,24 @@ export interface RegistryEntry {
 // Keys are registry item names: blocks render themselves, components render a demo.
 const registry: Record<string, RegistryEntry> = {
   avatar: { Component: AvatarDemo, config: avatarDemoConfig },
+  "avatar-group": { Component: AvatarGroupDemo, config: avatarGroupDemoConfig },
   badge: { Component: BadgeDemo, config: badgeDemoConfig },
   blog: { Component: Blog, config: blogConfig },
   "brand-mark": { Component: BrandMarkDemo, config: brandMarkDemoConfig },
   changelog: { Component: Changelog, config: changelogConfig },
+  checklist: { Component: ChecklistDemo, config: checklistDemoConfig },
   divider: { Component: DividerDemo, config: dividerDemoConfig },
   editorial: { Component: Editorial, config: editorialConfig },
   event: { Component: Event, config: eventConfig },
   grid: { Component: Grid, config: gridConfig },
   "grid-lines": { Component: GridLinesDemo, config: gridLinesDemoConfig },
   logo: { Component: Logo, config: logoConfig },
+  "minimal-brand": { Component: MinimalBrand, config: minimalBrandConfig },
   owner: { Component: Owner, config: ownerConfig },
   photo: { Component: Photo, config: photoConfig },
   product: { Component: Product, config: productConfig },
   profile: { Component: Profile, config: profileConfig },
+  "progress-bar": { Component: ProgressBarDemo, config: progressBarDemoConfig },
   quote: { Component: Quote, config: quoteConfig },
   recipe: { Component: Recipe, config: recipeConfig },
   "shadcn-registry-1": {
@@ -116,6 +142,8 @@ const registry: Record<string, RegistryEntry> = {
   shiori: { Component: Shiori, config: shioriConfig },
   showcase: { Component: Showcase, config: showcaseConfig },
   simple: { Component: Simple, config: simpleConfig },
+  sparkline: { Component: SparklineDemo, config: sparklineDemoConfig },
+  "star-rating": { Component: StarRatingDemo, config: starRatingDemoConfig },
   stat: { Component: Stat, config: statConfig },
   terminal: { Component: Terminal, config: terminalConfig },
   "terminal-frame": {
