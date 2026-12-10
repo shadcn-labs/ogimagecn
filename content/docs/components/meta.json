@@ -3,11 +3,15 @@
   "pages": [
     "index",
     "avatar",
+    "avatar-group",
     "badge",
     "brand-mark",
+    "checklist",
     "divider",
     "grid-lines",
     "progress-bar",
+    "sparkline",
+    "star-rating",
     "waveform"
   ]
 }
