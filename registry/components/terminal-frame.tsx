@@ -1,3 +1,4 @@
+import { Children } from "react";
 import type { CSSProperties, ReactNode } from "react";
 
 export interface TerminalFrameProps {
@@ -88,9 +89,14 @@ export const TerminalFrame = ({
         gap: Math.round(fontSize * 0.4),
         lineHeight: 1.4,
         padding: "28px 32px",
+        whiteSpace: "pre-wrap",
       }}
     >
-      {children}
+      {Children.toArray(children).map((child, index) => (
+        <div key={index} style={{ display: "flex" }}>
+          {child}
+        </div>
+      ))}
       {prompt && (
         <div style={{ alignItems: "center", display: "flex", gap: "12px" }}>
           <div style={{ color: "#22c55e", display: "flex" }}>{prompt}</div>
