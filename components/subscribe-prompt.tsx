@@ -148,11 +148,11 @@ export const SubscribePrompt = () => {
             className="text-muted-foreground hover:text-foreground h-auto w-fit gap-1 p-0 px-0 text-xs font-medium hover:no-underline has-[>svg]:px-0"
           >
             <a
-              href={addQueryParams(LINK.SHADCN_WEEKLY_FIRST_ISSUE, UTM_PARAMS)}
+              href={addQueryParams(LINK.SHADCN_WEEKLY_LATEST_ISSUE, UTM_PARAMS)}
               target="_blank"
               rel="noreferrer"
             >
-              Read the first issue
+              Read the latest issue
               <ArrowUpRightIcon aria-hidden="true" className="size-3" />
             </a>
           </Button>
