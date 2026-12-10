@@ -6,6 +6,7 @@ import {
   readDismissedAt,
   rememberDismissal,
   SUBSCRIBE_PROMPT_DELAY_MS,
+  SUBSCRIBE_PROMPT_DISMISSED_KEY,
   wasRecentlyDismissed,
 } from "@/lib/subscribe-prompt";
 
@@ -22,11 +23,29 @@ export const useSubscribePrompt = () => {
       return;
     }
 
-    const timer = window.setTimeout(
-      () => setOpen(true),
-      SUBSCRIBE_PROMPT_DELAY_MS
-    );
-    return () => window.clearTimeout(timer);
+    // Recheck at open time: another tab may have dismissed the prompt while
+    // this tab's timer was pending.
+    const timer = window.setTimeout(() => {
+      if (!wasRecentlyDismissed(readDismissedAt())) {
+        setOpen(true);
+      }
+    }, SUBSCRIBE_PROMPT_DELAY_MS);
+
+    const onStorage = (event: StorageEvent) => {
+      if (
+        event.key === SUBSCRIBE_PROMPT_DISMISSED_KEY &&
+        wasRecentlyDismissed(readDismissedAt())
+      ) {
+        setOpen(false);
+      }
+    };
+
+    window.addEventListener("storage", onStorage);
+
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("storage", onStorage);
+    };
   }, []);
 
   const dismiss = useCallback(() => {

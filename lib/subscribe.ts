@@ -1,10 +1,13 @@
+import { ROUTES } from "@/constants/routes";
+
 /**
- * All Shadcn Labs sites share one Kit form. The subscribe endpoint lives on
- * shadcnweekly.com so Kit credentials and form settings stay in one place.
+ * All Shadcn Labs sites share one Kit form. Kit credentials live on
+ * shadcnweekly.com; the browser posts to the same-origin proxy in
+ * `app/api/subscribe/route.ts`, which forwards server-side. A direct
+ * cross-origin call would need CORS preflight to survive the apex-to-www
+ * redirect and per-deployment allowlist entries, so it is avoided here.
  */
-const SUBSCRIBE_API_URL =
-  process.env.NEXT_PUBLIC_SUBSCRIBE_API_URL ??
-  "https://shadcnweekly.com/api/subscribe.json";
+const SUBSCRIBE_API_URL = ROUTES.SUBSCRIBE;
 
 export const SUBSCRIBE_SOURCE = "ogimagecn";
 

@@ -106,7 +106,7 @@ export const SubscribePrompt = () => {
               ? { duration: 0.15 }
               : { damping: 30, stiffness: 380, type: "spring" }
           }
-          className="bg-popover text-popover-foreground fixed right-4 bottom-4 left-auto z-50 flex w-[calc(100vw-2rem)] flex-col gap-3 rounded-2xl border p-4 shadow-xl sm:right-6 sm:bottom-6 sm:w-[22rem] print:hidden"
+          className="bg-popover text-popover-foreground fixed right-4 bottom-4 left-auto z-50 flex max-h-[calc(100dvh-2rem)] w-[calc(100vw-2rem)] flex-col gap-3 overflow-y-auto rounded-2xl border p-4 shadow-xl sm:right-6 sm:bottom-6 sm:w-[22rem] sm:max-h-[calc(100dvh-3rem)] print:hidden"
         >
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-2">
