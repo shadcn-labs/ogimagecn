@@ -10,6 +10,7 @@
     "divider",
     "grid-lines",
     "sparkline",
+    "star-rating",
     "waveform"
   ]
 }

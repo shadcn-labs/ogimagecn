@@ -69,6 +69,10 @@ import {
   SparklineDemo,
   sparklineDemoConfig,
 } from "@/registry/examples/sparkline";
+import {
+  StarRatingDemo,
+  starRatingDemoConfig,
+} from "@/registry/examples/star-rating";
 import { WaveformDemo, waveformDemoConfig } from "@/registry/examples/waveform";
 import type { ControlConfig } from "@/registry/lib/customizer-config";
 
@@ -130,6 +134,7 @@ const registry: Record<string, RegistryEntry> = {
   showcase: { Component: Showcase, config: showcaseConfig },
   simple: { Component: Simple, config: simpleConfig },
   sparkline: { Component: SparklineDemo, config: sparklineDemoConfig },
+  "star-rating": { Component: StarRatingDemo, config: starRatingDemoConfig },
   stat: { Component: Stat, config: statConfig },
   terminal: { Component: Terminal, config: terminalConfig },
   waveform: { Component: WaveformDemo, config: waveformDemoConfig },
