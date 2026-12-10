@@ -161,6 +161,19 @@
       ]
     },
     {
+      "name": "window-chrome",
+      "type": "registry:ui",
+      "title": "Window Chrome",
+      "description": "A window frame with traffic-light dots, a title or URL bar, and a content slot.",
+      "files": [
+        {
+          "path": "registry/components/window-chrome.tsx",
+          "type": "registry:ui",
+          "target": "components/og/window-chrome.tsx"
+        }
+      ]
+    },
+    {
       "name": "simple",
       "type": "registry:block",
       "title": "Simple",
