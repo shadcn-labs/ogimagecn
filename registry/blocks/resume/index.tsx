@@ -18,10 +18,6 @@ export const Resume = ({ name, role, skills, url }: ResumeProps) => (
     }}
   >
     <div
-      style={{ backgroundColor: "#2563eb", display: "flex", width: "24px" }}
-    />
-
-    <div
       style={{
         display: "flex",
         flex: 1,
@@ -33,25 +29,12 @@ export const Resume = ({ name, role, skills, url }: ResumeProps) => (
       <div style={{ display: "flex", flexDirection: "column" }}>
         <div
           style={{
-            color: "#64748b",
-            display: "flex",
-            fontSize: "26px",
-            fontWeight: 600,
-            letterSpacing: "0.08em",
-            textTransform: "uppercase",
-          }}
-        >
-          Resume
-        </div>
-        <div
-          style={{
             display: "block",
             fontSize: name.length > 22 ? 76 : 92,
             fontWeight: 800,
             letterSpacing: "-0.03em",
             lineClamp: 1,
             lineHeight: 1.1,
-            marginTop: "16px",
           }}
         >
           {name}
