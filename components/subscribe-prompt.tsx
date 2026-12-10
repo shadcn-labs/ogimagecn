@@ -13,18 +13,14 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { LINK } from "@/constants/links";
-import { ROUTES } from "@/constants/routes";
 import { UTM_PARAMS } from "@/constants/site";
 import { useSubscribePrompt } from "@/hooks/use-subscribe-prompt";
 import { trackEvent } from "@/lib/events";
+import { subscribeToShadcnWeekly } from "@/lib/subscribe";
 import { rememberDismissal } from "@/lib/subscribe-prompt";
 import { addQueryParams } from "@/lib/url";
 
 type Status = "idle" | "loading" | "success" | "error";
-
-interface SubscribeResponse {
-  message?: string;
-}
 
 /**
  * Site-wide, non-modal prompt for Shadcn Weekly. It slides in after a short
@@ -69,34 +65,26 @@ export const SubscribePrompt = () => {
     setStatus("loading");
     setMessage("");
 
-    try {
-      const response = await fetch(ROUTES.SUBSCRIBE, {
-        body: JSON.stringify({ email: value, page: pathname, website }),
-        headers: { "Content-Type": "application/json" },
-        method: "POST",
-      });
-      const result = (await response.json()) as SubscribeResponse;
-      const resultMessage =
-        result.message ?? "Something went wrong. Please try again.";
+    const result = await subscribeToShadcnWeekly({
+      email: value,
+      page: pathname,
+      website,
+    });
 
-      if (!response.ok) {
-        setStatus("error");
-        setMessage(resultMessage);
-        return;
-      }
-
-      setStatus("success");
-      setMessage(resultMessage);
-      setEmail("");
-      rememberDismissal();
-      trackEvent({
-        name: "subscribe_weekly",
-        properties: { source: "prompt" },
-      });
-    } catch {
+    if (!result.ok) {
       setStatus("error");
-      setMessage("Network error. Please try again.");
+      setMessage(result.message);
+      return;
     }
+
+    setStatus("success");
+    setMessage(result.message);
+    setEmail("");
+    rememberDismissal();
+    trackEvent({
+      name: "subscribe_weekly",
+      properties: { source: "prompt" },
+    });
   };
 
   return (

@@ -41,5 +41,4 @@ export const ROUTES = {
   SCAN_WECHAT: "/scan/wechat",
   SITEMAP: "/sitemap.xml",
   SPONSOR: "/sponsor",
-  SUBSCRIBE: "/api/subscribe",
 } as const;
