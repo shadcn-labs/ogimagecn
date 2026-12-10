@@ -68,7 +68,14 @@ export const Resume = ({ name, role, skills, url }: ResumeProps) => (
               background="#e2e8f0"
               color="#1e293b"
               key={skill}
-              style={{ fontSize: "28px", padding: "10px 24px" }}
+              style={{
+                fontSize: "28px",
+                maxWidth: "100%",
+                overflow: "hidden",
+                padding: "10px 24px",
+                textOverflow: "ellipsis",
+                whiteSpace: "nowrap",
+              }}
             >
               {skill}
             </Badge>
