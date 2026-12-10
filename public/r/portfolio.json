@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "portfolio",
+  "title": "Portfolio",
+  "description": "A portfolio project Open Graph image with a title, short description, role chips, and an image panel.",
+  "registryDependencies": [
+    "https://ogimagecn.com/r/badge.json",
+    "https://ogimagecn.com/r/divider.json"
+  ],
+  "files": [
+    {
+      "path": "registry/blocks/portfolio/index.tsx",
+      "content": "import { Badge } from \"@/components/og/badge\";\nimport { Divider } from \"@/components/og/divider\";\n\nexport interface PortfolioProps {\n  title: string;\n  description: string;\n  roles: string[];\n  meta: string;\n  image?: string;\n  brand: string;\n}\n\nexport const Portfolio = ({\n  title,\n  description,\n  roles,\n  meta,\n  image,\n  brand,\n}: PortfolioProps) => {\n  const fallback =\n    \"linear-gradient(135deg, #0f172a 0%, #0e7490 50%, #22d3ee 100%)\";\n\n  return (\n    <div\n      style={{\n        backgroundColor: \"#0a0a0a\",\n        color: \"#fafafa\",\n        display: \"flex\",\n        gap: \"56px\",\n        height: \"100%\",\n        padding: \"72px\",\n        width: \"100%\",\n      }}\n    >\n      <div\n        style={{\n          display: \"flex\",\n          flexDirection: \"column\",\n          flexGrow: 1,\n          justifyContent: \"space-between\",\n          width: \"620px\",\n        }}\n      >\n        <div\n          style={{\n            color: \"#a1a1aa\",\n            display: \"flex\",\n            fontSize: \"26px\",\n            fontWeight: 600,\n            letterSpacing: \"0.08em\",\n            textTransform: \"uppercase\",\n          }}\n        >\n          {brand}\n        </div>\n\n        <div style={{ display: \"flex\", flexDirection: \"column\" }}>\n          <div\n            style={{\n              display: \"block\",\n              fontSize: title.length > 32 ? 60 : 72,\n              fontWeight: 700,\n              letterSpacing: \"-0.03em\",\n              lineClamp: 2,\n              lineHeight: 1.05,\n              wordBreak: \"break-word\",\n            }}\n          >\n            {title}\n          </div>\n          <div\n            style={{\n              color: \"#a1a1aa\",\n              display: \"block\",\n              fontSize: \"28px\",\n              lineClamp: 2,\n              lineHeight: 1.4,\n              marginTop: \"20px\",\n              wordBreak: \"break-word\",\n            }}\n          >\n            {description}\n          </div>\n          <div\n            style={{\n              display: \"flex\",\n              flexWrap: \"wrap\",\n              gap: \"12px\",\n              marginTop: \"32px\",\n              maxHeight: \"96px\",\n              overflow: \"hidden\",\n            }}\n          >\n            {roles.slice(0, 4).map((role) => (\n              <Badge\n                background=\"rgba(34,211,238,0.12)\"\n                borderColor=\"rgba(34,211,238,0.35)\"\n                color=\"#67e8f9\"\n                key={role}\n                style={{\n                  fontSize: \"20px\",\n                  maxWidth: \"260px\",\n                  padding: \"6px 16px\",\n                }}\n              >\n                <span\n                  style={{\n                    display: \"block\",\n                    overflow: \"hidden\",\n                    textOverflow: \"ellipsis\",\n                    whiteSpace: \"nowrap\",\n                  }}\n                >\n                  {role}\n                </span>\n              </Badge>\n            ))}\n          </div>\n        </div>\n\n        <div style={{ display: \"flex\", flexDirection: \"column\", gap: \"20px\" }}>\n          <Divider color=\"#27272a\" />\n          <div style={{ color: \"#71717a\", display: \"flex\", fontSize: \"24px\" }}>\n            {meta}\n          </div>\n        </div>\n      </div>\n\n      <div\n        style={{\n          backgroundColor: \"#18181b\",\n          backgroundImage: image ? `url(${image})` : fallback,\n          backgroundPosition: \"center\",\n          backgroundSize: \"cover\",\n          border: \"1px solid #27272a\",\n          borderRadius: \"28px\",\n          display: \"flex\",\n          flexShrink: 0,\n          height: \"486px\",\n          width: \"380px\",\n        }}\n      />\n    </div>\n  );\n};\n",
+      "type": "registry:component",
+      "target": "components/og/portfolio.tsx"
+    }
+  ],
+  "categories": [
+    "content"
+  ],
+  "type": "registry:block"
+}

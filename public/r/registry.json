@@ -353,6 +353,26 @@
       ]
     },
     {
+      "name": "portfolio",
+      "type": "registry:block",
+      "title": "Portfolio",
+      "description": "A portfolio project Open Graph image with a title, short description, role chips, and an image panel.",
+      "registryDependencies": [
+        "https://ogimagecn.com/r/badge.json",
+        "https://ogimagecn.com/r/divider.json"
+      ],
+      "categories": [
+        "content"
+      ],
+      "files": [
+        {
+          "path": "registry/blocks/portfolio/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/portfolio.tsx"
+        }
+      ]
+    },
+    {
       "name": "product",
       "type": "registry:block",
       "title": "Product",
