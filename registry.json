@@ -17,6 +17,20 @@
       ]
     },
     {
+      "name": "avatar-group",
+      "type": "registry:ui",
+      "title": "Avatar Group",
+      "description": "A row of overlapping avatars with a +N tile for the people that don't fit.",
+      "registryDependencies": ["https://ogimagecn.com/r/avatar.json"],
+      "files": [
+        {
+          "path": "registry/components/avatar-group.tsx",
+          "type": "registry:ui",
+          "target": "components/og/avatar-group.tsx"
+        }
+      ]
+    },
+    {
       "name": "badge",
       "type": "registry:ui",
       "title": "Badge",
@@ -39,6 +53,19 @@
           "path": "registry/components/brand-mark.tsx",
           "type": "registry:ui",
           "target": "components/og/brand-mark.tsx"
+        }
+      ]
+    },
+    {
+      "name": "checklist",
+      "type": "registry:ui",
+      "title": "Checklist",
+      "description": "A vertical list of checkmarked lines with configurable mark color, gap, and size.",
+      "files": [
+        {
+          "path": "registry/components/checklist.tsx",
+          "type": "registry:ui",
+          "target": "components/og/checklist.tsx"
         }
       ]
     },
@@ -78,6 +105,58 @@
           "path": "registry/components/waveform.tsx",
           "type": "registry:ui",
           "target": "components/og/waveform.tsx"
+        }
+      ]
+    },
+    {
+      "name": "progress-bar",
+      "type": "registry:ui",
+      "title": "Progress Bar",
+      "description": "A rounded track that fills to a value, with an optional label and percentage.",
+      "files": [
+        {
+          "path": "registry/components/progress-bar.tsx",
+          "type": "registry:ui",
+          "target": "components/og/progress-bar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sparkline",
+      "type": "registry:ui",
+      "title": "Sparkline",
+      "description": "A small line chart with an optional filled area, drawn as inline SVG.",
+      "files": [
+        {
+          "path": "registry/components/sparkline.tsx",
+          "type": "registry:ui",
+          "target": "components/og/sparkline.tsx"
+        }
+      ]
+    },
+    {
+      "name": "star-rating",
+      "type": "registry:ui",
+      "title": "Star Rating",
+      "description": "A row of SVG stars filled up to a value, with half stars and an optional score pill.",
+      "files": [
+        {
+          "path": "registry/components/star-rating.tsx",
+          "type": "registry:ui",
+          "target": "components/og/star-rating.tsx"
+        }
+      ]
+    },
+    {
+      "name": "terminal-frame",
+      "type": "registry:ui",
+      "title": "Terminal Frame",
+      "description": "Terminal window chrome with traffic light dots, an optional title and monospace rows ending in a prompt.",
+      "files": [
+        {
+          "path": "registry/components/terminal-frame.tsx",
+          "type": "registry:ui",
+          "target": "components/og/terminal-frame.tsx"
         }
       ]
     },
@@ -450,6 +529,21 @@
           "path": "registry/blocks/owner/index.tsx",
           "type": "registry:component",
           "target": "components/og/owner.tsx"
+        }
+      ]
+    },
+    {
+      "name": "minimal-brand",
+      "type": "registry:block",
+      "title": "Minimal Brand",
+      "description": "A minimal brand Open Graph image with a centered logo, the brand name, and a tagline on a light background.",
+      "registryDependencies": ["https://ogimagecn.com/r/brand-mark.json"],
+      "categories": ["brand"],
+      "files": [
+        {
+          "path": "registry/blocks/minimal-brand/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/minimal-brand.tsx"
         }
       ]
     },
