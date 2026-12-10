@@ -62,6 +62,10 @@ import {
   gridLinesDemoConfig,
 } from "@/registry/examples/grid-lines";
 import { WaveformDemo, waveformDemoConfig } from "@/registry/examples/waveform";
+import {
+  WindowChromeDemo,
+  windowChromeDemoConfig,
+} from "@/registry/examples/window-chrome";
 import type { ControlConfig } from "@/registry/lib/customizer-config";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -123,6 +127,10 @@ const registry: Record<string, RegistryEntry> = {
   stat: { Component: Stat, config: statConfig },
   terminal: { Component: Terminal, config: terminalConfig },
   waveform: { Component: WaveformDemo, config: waveformDemoConfig },
+  "window-chrome": {
+    Component: WindowChromeDemo,
+    config: windowChromeDemoConfig,
+  },
 };
 
 export default registry;

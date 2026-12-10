@@ -1,0 +1,73 @@
+---
+title: Window Chrome
+description: A window frame with traffic-light dots, a title or URL bar, and a content slot.
+---
+
+<ComponentPreview name="window-chrome" hideCode />
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ogimagecn/window-chrome
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="window-chrome" title="components/og/window-chrome.tsx" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import { WindowChrome } from "@/components/og/window-chrome";
+```
+
+```tsx
+<WindowChrome title="ogimagecn" url="ogimagecn.vercel.app">
+  <div style={{ display: "flex", flexDirection: "column", padding: "48px" }}>
+    <div style={{ display: "flex", fontSize: "56px", fontWeight: 700 }}>
+      Your content goes here
+    </div>
+  </div>
+</WindowChrome>
+```
+
+Use `variant="app"` for a native app title bar instead of a browser address bar:
+
+```tsx
+<WindowChrome title="Dashboard" variant="app">
+  <div style={{ display: "flex", padding: "48px" }}>...</div>
+</WindowChrome>
+```
+
+The frame fills the width of its parent. In the `browser` variant the URL bar shows `url` and falls back to `title`; the `app` variant centers `title` in the bar. The content slot clips anything that overflows, so keep children inside the frame.
+
+## API Reference
+
+| Prop       | Type                 | Default     |
+| ---------- | -------------------- | ----------- |
+| `children` | `ReactNode`          | —           |
+| `title`    | `string`             | —           |
+| `url`      | `string`             | —           |
+| `variant`  | `"browser" \| "app"` | `"browser"` |

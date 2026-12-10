@@ -8,6 +8,7 @@
     "checklist",
     "divider",
     "grid-lines",
-    "waveform"
+    "waveform",
+    "window-chrome"
   ]
 }
