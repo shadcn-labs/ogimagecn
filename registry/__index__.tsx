@@ -77,6 +77,10 @@ import {
   StarRatingDemo,
   starRatingDemoConfig,
 } from "@/registry/examples/star-rating";
+import {
+  TerminalFrameDemo,
+  terminalFrameDemoConfig,
+} from "@/registry/examples/terminal-frame";
 import { WaveformDemo, waveformDemoConfig } from "@/registry/examples/waveform";
 import type { ControlConfig } from "@/registry/lib/customizer-config";
 
@@ -142,6 +146,10 @@ const registry: Record<string, RegistryEntry> = {
   "star-rating": { Component: StarRatingDemo, config: starRatingDemoConfig },
   stat: { Component: Stat, config: statConfig },
   terminal: { Component: Terminal, config: terminalConfig },
+  "terminal-frame": {
+    Component: TerminalFrameDemo,
+    config: terminalFrameDemoConfig,
+  },
   waveform: { Component: WaveformDemo, config: waveformDemoConfig },
 };
 

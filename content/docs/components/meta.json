@@ -12,6 +12,7 @@
     "progress-bar",
     "sparkline",
     "star-rating",
+    "terminal-frame",
     "waveform"
   ]
 }
