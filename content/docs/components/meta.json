@@ -3,10 +3,13 @@
   "pages": [
     "index",
     "avatar",
+    "avatar-group",
     "badge",
     "brand-mark",
+    "checklist",
     "divider",
     "grid-lines",
+    "sparkline",
     "star-rating",
     "waveform"
   ]
