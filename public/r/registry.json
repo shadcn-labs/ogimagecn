@@ -148,6 +148,19 @@
       ]
     },
     {
+      "name": "stat-row",
+      "type": "registry:ui",
+      "title": "Stat Row",
+      "description": "A horizontal row of label/value metrics with optional vertical dividers.",
+      "files": [
+        {
+          "path": "registry/components/stat-row.tsx",
+          "type": "registry:ui",
+          "target": "components/og/stat-row.tsx"
+        }
+      ]
+    },
+    {
       "name": "terminal-frame",
       "type": "registry:ui",
       "title": "Terminal Frame",
@@ -574,9 +587,7 @@
         "https://ogimagecn.com/r/avatar.json",
         "https://ogimagecn.com/r/badge.json"
       ],
-      "categories": [
-        "product"
-      ],
+      "categories": ["product"],
       "files": [
         {
           "path": "registry/blocks/community-ama/index.tsx",
