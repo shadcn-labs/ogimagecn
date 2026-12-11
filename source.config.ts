@@ -1,13 +1,6 @@
-import {
-  defineConfig,
-  defineDocs,
-  frontmatterSchema,
-  metaSchema,
-} from "fumadocs-mdx/config";
+import { defineConfig } from "fumadocs-mdx/config";
 import { rehypePrettyCode } from "rehype-pretty-code";
-import { z } from "zod";
 
-import { DOCS_DIR } from "@/lib/docs";
 import { transformers } from "@/lib/highlight-code";
 
 export default defineConfig({
@@ -27,20 +20,5 @@ export default defineConfig({
 
       return plugins;
     },
-  },
-});
-
-export const docs = defineDocs({
-  dir: DOCS_DIR,
-  docs: {
-    postprocess: {
-      includeProcessedMarkdown: true,
-    },
-    schema: frontmatterSchema.extend({
-      date: z.string().or(z.date()).optional(),
-    }),
-  },
-  meta: {
-    schema: metaSchema,
   },
 });
