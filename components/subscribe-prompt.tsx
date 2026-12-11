@@ -144,7 +144,6 @@ export const SubscribePrompt = () => {
           <Button
             asChild
             variant="link"
-            onClick={dismiss}
             className="text-muted-foreground hover:text-foreground h-auto w-fit gap-1 p-0 px-0 text-xs font-medium hover:no-underline has-[>svg]:px-0"
           >
             <a
@@ -235,7 +234,6 @@ export const SubscribePrompt = () => {
               size="sm"
               variant="outline"
               className="flex-1 justify-center"
-              onClick={dismiss}
             >
               <a
                 href={addQueryParams(LINK.X_SHADCN_LABS, UTM_PARAMS)}
@@ -252,7 +250,6 @@ export const SubscribePrompt = () => {
               size="sm"
               variant="outline"
               className="flex-1 justify-center"
-              onClick={dismiss}
             >
               <a
                 href={addQueryParams(LINK.GITHUB, UTM_PARAMS)}

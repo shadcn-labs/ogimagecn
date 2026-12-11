@@ -12,8 +12,8 @@ import {
 
 /**
  * Opens the Shadcn Weekly prompt after a short delay unless it was dismissed
- * in the last week. Dismissing (close, Escape, or following an action) hides
- * it again for a week.
+ * in the last week. Dismissing (the close button or Escape) hides it again
+ * for a week; the links inside it leave it open.
  */
 export const useSubscribePrompt = () => {
   const [open, setOpen] = useState(false);
