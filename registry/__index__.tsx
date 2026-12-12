@@ -80,6 +80,10 @@ import {
   starRatingDemoConfig,
 } from "@/registry/examples/star-rating";
 import {
+  WindowChromeDemo,
+  windowChromeDemoConfig,
+} from "@/registry/examples/window-chrome";
+import {
   TerminalFrameDemo,
   terminalFrameDemoConfig,
 } from "@/registry/examples/terminal-frame";
@@ -154,6 +158,10 @@ const registry: Record<string, RegistryEntry> = {
     config: terminalFrameDemoConfig,
   },
   waveform: { Component: WaveformDemo, config: waveformDemoConfig },
+  "window-chrome": {
+    Component: WindowChromeDemo,
+    config: windowChromeDemoConfig,
+  },
 };
 
 export default registry;
