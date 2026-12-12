@@ -266,10 +266,10 @@ export const SubscribePrompt = () => {
 
       {status === "success" ? (
         <>
-          <span className="grid size-10 place-items-center self-center rounded-full bg-[#0082fb]/10 text-[#0082fb]">
+          <span className="grid size-13 place-items-center self-center rounded-full bg-[#0082fb]/10 text-[#0082fb]">
             <CheckIcon
               aria-hidden="true"
-              className="size-5"
+              className="size-6"
               strokeWidth={2.5}
             />
           </span>
