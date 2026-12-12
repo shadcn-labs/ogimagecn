@@ -265,7 +265,7 @@ export const SubscribePrompt = () => {
       </div>
 
       {status === "success" ? (
-        <div className="flex flex-col items-center gap-4 py-2 text-center">
+        <div className="flex flex-col items-center gap-3 py-1.5 text-center">
           <span className="grid size-10 place-items-center rounded-full bg-[#0082fb]/10 text-[#0082fb]">
             <CheckIcon
               aria-hidden="true"
