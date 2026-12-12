@@ -7,7 +7,8 @@ export const SUBSCRIBE_PROMPT_DISMISS_MS = 7 * 24 * 60 * 60 * 1000;
 
 /**
  * True when the prompt was dismissed within the last week. Kept pure so the
- * dismissal window is easy to reason about without a DOM.
+ * dismissal window is easy to reason about without a DOM. A timestamp ahead
+ * of the clock (the clock was moved back) does not count.
  */
 export const wasRecentlyDismissed = (
   dismissedAt: number | null | undefined,
@@ -15,6 +16,7 @@ export const wasRecentlyDismissed = (
 ): boolean =>
   typeof dismissedAt === "number" &&
   Number.isFinite(dismissedAt) &&
+  now >= dismissedAt &&
   now - dismissedAt < SUBSCRIBE_PROMPT_DISMISS_MS;
 
 /** Reads the stored dismissal timestamp, guarding against storage/SSR throwups. */
