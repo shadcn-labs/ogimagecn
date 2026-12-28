@@ -234,6 +234,24 @@
       ]
     },
     {
+      "name": "year-in-review",
+      "type": "registry:block",
+      "title": "Year in Review",
+      "description": "A year-in-review Open Graph image with a big year and three stat columns.",
+      "registryDependencies": [
+        "https://ogimagecn.com/r/badge.json",
+        "https://ogimagecn.com/r/brand-mark.json"
+      ],
+      "categories": ["data"],
+      "files": [
+        {
+          "path": "registry/blocks/year-in-review/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/year-in-review.tsx"
+        }
+      ]
+    },
+    {
       "name": "quote",
       "type": "registry:block",
       "title": "Quote",
