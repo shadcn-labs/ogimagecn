@@ -1,0 +1,74 @@
+---
+title: Icon Tile
+description: A square tile with a centered inline SVG glyph, sized and rounded to fit your layout.
+---
+
+<ComponentPreview name="icon-tile" hideCode />
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ogimagecn/icon-tile
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="icon-tile" title="components/og/icon-tile.tsx" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import { IconTile } from "@/components/og/icon-tile";
+```
+
+```tsx
+<IconTile background="#7c3aed" color="#ffffff" radius={20} size={120}>
+  <svg
+    fill="none"
+    height={56}
+    stroke="currentColor"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    strokeWidth={2}
+    viewBox="0 0 24 24"
+    width={56}
+  >
+    <path d="M20 6L9 17l-5-5" />
+  </svg>
+</IconTile>
+```
+
+Pass an inline SVG as `children` with a `viewBox` and explicit `width`/`height`, and strip any `<title>` element.
+
+## API Reference
+
+| Prop         | Type               | Default |
+| ------------ | ------------------ | ------- |
+| `background` | `string`           | —       |
+| `color`      | `string`           | —       |
+| `size`       | `number`           | `80`    |
+| `radius`     | `number \| string` | `16`    |
+| `children`   | `ReactNode`        | —       |
+| `style`      | `CSSProperties`    | —       |

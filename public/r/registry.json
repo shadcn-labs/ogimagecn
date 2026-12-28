@@ -96,6 +96,19 @@
       ]
     },
     {
+      "name": "icon-tile",
+      "type": "registry:ui",
+      "title": "Icon Tile",
+      "description": "A square tile with a centered inline SVG glyph.",
+      "files": [
+        {
+          "path": "registry/components/icon-tile.tsx",
+          "type": "registry:ui",
+          "target": "components/og/icon-tile.tsx"
+        }
+      ]
+    },
+    {
       "name": "waveform",
       "type": "registry:ui",
       "title": "Waveform",
