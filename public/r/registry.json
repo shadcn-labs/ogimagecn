@@ -179,6 +179,24 @@
       ]
     },
     {
+      "name": "countdown",
+      "type": "registry:block",
+      "title": "Countdown",
+      "description": "A launch teaser with a giant days-remaining number, caption, and launch date chip.",
+      "registryDependencies": [
+        "https://ogimagecn.com/r/badge.json",
+        "https://ogimagecn.com/r/brand-mark.json"
+      ],
+      "categories": ["product"],
+      "files": [
+        {
+          "path": "registry/blocks/countdown/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/countdown.tsx"
+        }
+      ]
+    },
+    {
       "name": "grid",
       "type": "registry:block",
       "title": "Grid",
