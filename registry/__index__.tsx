@@ -68,6 +68,10 @@ import {
   gridLinesDemoConfig,
 } from "@/registry/examples/grid-lines";
 import {
+  IconTileDemo,
+  iconTileDemoConfig,
+} from "@/registry/examples/icon-tile";
+import {
   ProgressBarDemo,
   progressBarDemoConfig,
 } from "@/registry/examples/progress-bar";
@@ -109,6 +113,7 @@ const registry: Record<string, RegistryEntry> = {
   event: { Component: Event, config: eventConfig },
   grid: { Component: Grid, config: gridConfig },
   "grid-lines": { Component: GridLinesDemo, config: gridLinesDemoConfig },
+  "icon-tile": { Component: IconTileDemo, config: iconTileDemoConfig },
   logo: { Component: Logo, config: logoConfig },
   "minimal-brand": { Component: MinimalBrand, config: minimalBrandConfig },
   owner: { Component: Owner, config: ownerConfig },
