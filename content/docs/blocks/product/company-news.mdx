@@ -1,0 +1,81 @@
+---
+title: Company News
+description: An announcement card with a chip, headline, excerpt, and date line.
+---
+
+<ComponentPreview hideCode name="company-news" />
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ogimagecn/company-news
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="badge" title="components/og/badge.tsx" />
+
+<ComponentSource name="brand-mark" title="components/og/brand-mark.tsx" />
+
+<ComponentSource name="company-news" title="components/og/company-news.tsx" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import { ImageResponse } from "next/og";
+
+import { CompanyNews } from "@/components/og/company-news";
+```
+
+```tsx
+export function GET() {
+  return new ImageResponse(
+    <CompanyNews
+      label="Press release"
+      title="ogimagecn raises the bar for social cards"
+      excerpt="A shadcn registry of social card components you can copy, paste, and ship."
+      date="June 5, 2026"
+      brand="ogimagecn"
+    />,
+    {
+      width: 1200,
+      height: 630,
+    }
+  );
+}
+```
+
+## API Reference
+
+### CompanyNews
+
+| Prop      | Type     |
+| --------- | -------- |
+| `label`   | `string` |
+| `title`   | `string` |
+| `excerpt` | `string` |
+| `date`    | `string` |
+| `brand`   | `string` |
+| `logo`    | `string` |

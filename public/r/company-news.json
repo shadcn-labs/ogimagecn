@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "company-news",
+  "title": "Company News",
+  "description": "An announcement card with a chip, headline, excerpt, and date line.",
+  "registryDependencies": [
+    "https://ogimagecn.com/r/badge.json",
+    "https://ogimagecn.com/r/brand-mark.json"
+  ],
+  "files": [
+    {
+      "path": "registry/blocks/company-news/index.tsx",
+      "content": "import { Badge } from \"@/components/og/badge\";\nimport { BrandMark } from \"@/components/og/brand-mark\";\n\nexport interface CompanyNewsProps {\n  /** Announcement chip text, e.g. \"Press release\". */\n  label: string;\n  title: string;\n  excerpt: string;\n  /** Date line, e.g. \"June 5, 2026\". */\n  date: string;\n  brand: string;\n  logo?: string;\n}\n\nexport const CompanyNews = ({\n  label,\n  title,\n  excerpt,\n  date,\n  brand,\n  logo,\n}: CompanyNewsProps) => (\n  <div\n    style={{\n      backgroundColor: \"#0a0a0a\",\n      backgroundImage:\n        \"radial-gradient(circle at 0% 100%, rgba(124,58,237,0.18), transparent 55%)\",\n      color: \"#fafafa\",\n      display: \"flex\",\n      flexDirection: \"column\",\n      height: \"100%\",\n      justifyContent: \"space-between\",\n      padding: \"80px\",\n      width: \"100%\",\n    }}\n  >\n    <div\n      style={{\n        alignItems: \"center\",\n        display: \"flex\",\n        justifyContent: \"space-between\",\n      }}\n    >\n      <Badge\n        background=\"rgba(124,58,237,0.15)\"\n        borderColor=\"rgba(124,58,237,0.4)\"\n        color=\"#a78bfa\"\n        style={{ alignSelf: \"flex-start\" }}\n        uppercase\n      >\n        {label}\n      </Badge>\n      <div\n        style={{\n          alignItems: \"center\",\n          display: \"flex\",\n          fontSize: \"28px\",\n          fontWeight: 600,\n          gap: \"12px\",\n        }}\n      >\n        <BrandMark background=\"#7c3aed\" size={36} src={logo} />\n        {brand}\n      </div>\n    </div>\n\n    <div style={{ display: \"flex\", flexDirection: \"column\" }}>\n      <div\n        style={{\n          display: \"block\",\n          fontSize: title.length > 48 ? 64 : 78,\n          fontWeight: 700,\n          letterSpacing: \"-0.03em\",\n          lineClamp: 3,\n          lineHeight: 1.05,\n          maxWidth: \"1000px\",\n          wordBreak: \"break-word\",\n        }}\n      >\n        {title}\n      </div>\n      <div\n        style={{\n          color: \"#a1a1aa\",\n          display: \"block\",\n          fontSize: \"34px\",\n          lineClamp: 2,\n          lineHeight: 1.4,\n          marginTop: \"28px\",\n          maxWidth: \"920px\",\n          wordBreak: \"break-word\",\n        }}\n      >\n        {excerpt}\n      </div>\n    </div>\n\n    <div\n      style={{\n        alignItems: \"center\",\n        color: \"#a1a1aa\",\n        display: \"flex\",\n        fontSize: \"28px\",\n        gap: \"16px\",\n      }}\n    >\n      <div\n        style={{\n          backgroundColor: \"#7c3aed\",\n          borderRadius: \"999px\",\n          height: \"10px\",\n          width: \"10px\",\n        }}\n      />\n      {date}\n    </div>\n  </div>\n);\n",
+      "type": "registry:component",
+      "target": "components/og/company-news.tsx"
+    }
+  ],
+  "categories": [
+    "product"
+  ],
+  "type": "registry:block"
+}
