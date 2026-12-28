@@ -234,6 +234,24 @@
       ]
     },
     {
+      "name": "press-release",
+      "type": "registry:block",
+      "title": "Press Release",
+      "description": "A press-release Open Graph image with a release chip, headline, excerpt, and contact line.",
+      "registryDependencies": [
+        "https://ogimagecn.com/r/badge.json",
+        "https://ogimagecn.com/r/brand-mark.json"
+      ],
+      "categories": ["product"],
+      "files": [
+        {
+          "path": "registry/blocks/press-release/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/press-release.tsx"
+        }
+      ]
+    },
+    {
       "name": "quote",
       "type": "registry:block",
       "title": "Quote",

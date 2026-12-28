@@ -18,6 +18,8 @@ import { Owner } from "@/registry/blocks/owner";
 import { ownerConfig } from "@/registry/blocks/owner/config";
 import { Photo } from "@/registry/blocks/photo";
 import { photoConfig } from "@/registry/blocks/photo/config";
+import { PressRelease } from "@/registry/blocks/press-release";
+import { pressReleaseConfig } from "@/registry/blocks/press-release/config";
 import { Product } from "@/registry/blocks/product";
 import { productConfig } from "@/registry/blocks/product/config";
 import { Profile } from "@/registry/blocks/profile";
@@ -113,6 +115,7 @@ const registry: Record<string, RegistryEntry> = {
   "minimal-brand": { Component: MinimalBrand, config: minimalBrandConfig },
   owner: { Component: Owner, config: ownerConfig },
   photo: { Component: Photo, config: photoConfig },
+  "press-release": { Component: PressRelease, config: pressReleaseConfig },
   product: { Component: Product, config: productConfig },
   profile: { Component: Profile, config: profileConfig },
   "progress-bar": { Component: ProgressBarDemo, config: progressBarDemoConfig },
