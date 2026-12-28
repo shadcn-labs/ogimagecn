@@ -17,8 +17,8 @@ export interface RingBadgeProps {
 
 /**
  * Award-style seal made of two concentric bordered rings with the label
- * centered inside. Column parents stretch it to full width; pass
- * `style={{ alignSelf: "flex-start" }}` to keep it hugging its content.
+ * centered inside. The outer ring has an explicit `width`/`height`, so its
+ * diameter is fixed at `size` regardless of the parent's alignment.
  */
 export const RingBadge = ({
   center = true,
