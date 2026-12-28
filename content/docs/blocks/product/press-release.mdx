@@ -1,0 +1,83 @@
+---
+title: Press Release
+description: A press-release card with a release chip, headline, excerpt, and contact line.
+---
+
+<ComponentPreview hideCode name="press-release" />
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ogimagecn/press-release
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="badge" title="components/og/badge.tsx" />
+
+<ComponentSource name="brand-mark" title="components/og/brand-mark.tsx" />
+
+<ComponentSource name="press-release" title="components/og/press-release.tsx" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import { ImageResponse } from "next/og";
+
+import { PressRelease } from "@/components/og/press-release";
+```
+
+```tsx
+export function GET() {
+  return new ImageResponse(
+    <PressRelease
+      label="For immediate release"
+      title="ogimagecn raises the bar for social cards"
+      excerpt="A shadcn registry of social card components you can copy, paste, and ship."
+      date="June 5, 2026"
+      contact="press@ogimagecn.com"
+      brand="ogimagecn"
+    />,
+    {
+      width: 1200,
+      height: 630,
+    }
+  );
+}
+```
+
+## API Reference
+
+### PressRelease
+
+| Prop      | Type     |
+| --------- | -------- |
+| `label`   | `string` |
+| `title`   | `string` |
+| `excerpt` | `string` |
+| `date`    | `string` |
+| `contact` | `string` |
+| `brand`   | `string` |
+| `logo`    | `string` |
