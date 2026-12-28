@@ -122,6 +122,19 @@
       ]
     },
     {
+      "name": "ring-badge",
+      "type": "registry:ui",
+      "title": "Ring Badge",
+      "description": "An award-style seal with two concentric rings and a centered label.",
+      "files": [
+        {
+          "path": "registry/components/ring-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/og/ring-badge.tsx"
+        }
+      ]
+    },
+    {
       "name": "sparkline",
       "type": "registry:ui",
       "title": "Sparkline",
