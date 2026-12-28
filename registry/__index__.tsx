@@ -72,6 +72,10 @@ import {
   progressBarDemoConfig,
 } from "@/registry/examples/progress-bar";
 import {
+  RingBadgeDemo,
+  ringBadgeDemoConfig,
+} from "@/registry/examples/ring-badge";
+import {
   SparklineDemo,
   sparklineDemoConfig,
 } from "@/registry/examples/sparkline";
@@ -118,6 +122,7 @@ const registry: Record<string, RegistryEntry> = {
   "progress-bar": { Component: ProgressBarDemo, config: progressBarDemoConfig },
   quote: { Component: Quote, config: quoteConfig },
   recipe: { Component: Recipe, config: recipeConfig },
+  "ring-badge": { Component: RingBadgeDemo, config: ringBadgeDemoConfig },
   "shadcn-registry-1": {
     Component: ShadcnRegistry1,
     config: shadcnRegistry1Config,
