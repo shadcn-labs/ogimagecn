@@ -31,7 +31,10 @@ export const IconTile = ({
   <div
     style={{
       alignItems: "center",
-      backgroundColor: background,
+      // Satori takes gradients only via `backgroundImage`; plain colors via `backgroundColor`.
+      ...(background.includes("gradient")
+        ? { backgroundImage: background }
+        : { backgroundColor: background }),
       borderRadius: radius,
       display: "flex",
       flexShrink: 0,
