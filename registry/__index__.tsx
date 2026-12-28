@@ -48,6 +48,8 @@ import { Stat } from "@/registry/blocks/stat";
 import { statConfig } from "@/registry/blocks/stat/config";
 import { Terminal } from "@/registry/blocks/terminal";
 import { terminalConfig } from "@/registry/blocks/terminal/config";
+import { YearInReview } from "@/registry/blocks/year-in-review";
+import { yearInReviewConfig } from "@/registry/blocks/year-in-review/config";
 import { AvatarDemo, avatarDemoConfig } from "@/registry/examples/avatar";
 import {
   AvatarGroupDemo,
@@ -154,6 +156,7 @@ const registry: Record<string, RegistryEntry> = {
     config: terminalFrameDemoConfig,
   },
   waveform: { Component: WaveformDemo, config: waveformDemoConfig },
+  "year-in-review": { Component: YearInReview, config: yearInReviewConfig },
 };
 
 export default registry;
