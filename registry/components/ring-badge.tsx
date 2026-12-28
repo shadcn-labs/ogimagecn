@@ -12,6 +12,7 @@ export interface RingBadgeProps {
   size?: number;
   /** Color used for both rings and the label. */
   color?: string;
+  /** Additional style applied to the outer ring. */
   style?: CSSProperties;
 }
 
