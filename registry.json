@@ -582,6 +582,24 @@
           "target": "components/og/community-ama.tsx"
         }
       ]
+    },
+    {
+      "name": "company-news",
+      "type": "registry:block",
+      "title": "Company News",
+      "description": "An announcement card with a chip, headline, excerpt, and date line.",
+      "registryDependencies": [
+        "https://ogimagecn.com/r/badge.json",
+        "https://ogimagecn.com/r/brand-mark.json"
+      ],
+      "categories": ["product"],
+      "files": [
+        {
+          "path": "registry/blocks/company-news/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/company-news.tsx"
+        }
+      ]
     }
   ]
 }
