@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "speaker",
+  "title": "Speaker",
+  "description": "A conference speaker Open Graph image with a large avatar, name and role, and talk title.",
+  "registryDependencies": [
+    "https://ogimagecn.com/r/avatar.json",
+    "https://ogimagecn.com/r/badge.json"
+  ],
+  "files": [
+    {
+      "path": "registry/blocks/speaker/index.tsx",
+      "content": "import { Avatar } from \"@/components/og/avatar\";\nimport { Badge } from \"@/components/og/badge\";\n\nexport interface SpeakerProps {\n  label: string;\n  event: string;\n  name: string;\n  role: string;\n  title: string;\n  avatar?: string;\n}\n\nexport const Speaker = ({\n  label,\n  event,\n  name,\n  role,\n  title,\n  avatar = \"\",\n}: SpeakerProps) => (\n  <div\n    style={{\n      alignItems: \"center\",\n      backgroundColor: \"#0a0a0a\",\n      backgroundImage:\n        \"radial-gradient(circle at 100% 50%, rgba(56,189,248,0.22), transparent 55%)\",\n      // The satori package defaults to content-box, next/og to border-box.\n      boxSizing: \"border-box\",\n      color: \"#fafafa\",\n      display: \"flex\",\n      gap: \"64px\",\n      height: \"100%\",\n      padding: \"72px\",\n      width: \"100%\",\n    }}\n  >\n    <div\n      style={{\n        display: \"flex\",\n        flex: 1,\n        flexDirection: \"column\",\n        height: \"100%\",\n        justifyContent: \"space-between\",\n      }}\n    >\n      <div style={{ alignItems: \"center\", display: \"flex\", gap: \"20px\" }}>\n        <Badge\n          background=\"rgba(56,189,248,0.15)\"\n          borderColor=\"rgba(56,189,248,0.4)\"\n          color=\"#38bdf8\"\n          style={{ flexShrink: 0 }}\n          uppercase\n        >\n          {label}\n        </Badge>\n        <div\n          style={{\n            color: \"#a1a1aa\",\n            display: \"block\",\n            flex: 1,\n            fontSize: \"28px\",\n            lineClamp: 1,\n            wordBreak: \"break-word\",\n          }}\n        >\n          {event}\n        </div>\n      </div>\n\n      <div style={{ display: \"flex\", flexDirection: \"column\" }}>\n        <div\n          style={{\n            display: \"block\",\n            fontSize: name.length > 16 ? 56 : 84,\n            fontWeight: 700,\n            letterSpacing: \"-0.03em\",\n            lineClamp: name.length > 16 ? 3 : 2,\n            lineHeight: 1.05,\n            wordBreak: \"break-word\",\n          }}\n        >\n          {name}\n        </div>\n        <div\n          style={{\n            color: \"#38bdf8\",\n            display: \"block\",\n            fontSize: \"32px\",\n            fontWeight: 600,\n            lineClamp: 1,\n            marginTop: \"12px\",\n            wordBreak: \"break-word\",\n          }}\n        >\n          {role}\n        </div>\n      </div>\n\n      <div\n        style={{\n          borderLeft: \"4px solid #38bdf8\",\n          display: \"flex\",\n          paddingLeft: \"24px\",\n        }}\n      >\n        <div\n          style={{\n            color: \"#e4e4e7\",\n            display: \"block\",\n            flex: 1,\n            fontSize: title.length > 60 ? 32 : 40,\n            fontWeight: 500,\n            lineClamp: 3,\n            lineHeight: 1.25,\n            wordBreak: \"break-word\",\n          }}\n        >\n          {title}\n        </div>\n      </div>\n    </div>\n\n    <div\n      style={{\n        border: \"2px solid rgba(56,189,248,0.35)\",\n        borderRadius: \"999px\",\n        display: \"flex\",\n        flexShrink: 0,\n        padding: \"20px\",\n      }}\n    >\n      <Avatar\n        background=\"#38bdf8\"\n        color=\"#0a0a0a\"\n        name={name}\n        size={360}\n        src={avatar}\n      />\n    </div>\n  </div>\n);\n",
+      "type": "registry:component",
+      "target": "components/og/speaker.tsx"
+    }
+  ],
+  "categories": [
+    "product"
+  ],
+  "type": "registry:block"
+}

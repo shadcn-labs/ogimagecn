@@ -582,6 +582,24 @@
           "target": "components/og/community-ama.tsx"
         }
       ]
+    },
+    {
+      "name": "speaker",
+      "type": "registry:block",
+      "title": "Speaker",
+      "description": "A conference speaker Open Graph image with a large avatar, name and role, and talk title.",
+      "registryDependencies": [
+        "https://ogimagecn.com/r/avatar.json",
+        "https://ogimagecn.com/r/badge.json"
+      ],
+      "categories": ["product"],
+      "files": [
+        {
+          "path": "registry/blocks/speaker/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/speaker.tsx"
+        }
+      ]
     }
   ]
 }

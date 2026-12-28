@@ -44,6 +44,8 @@ import { Showcase } from "@/registry/blocks/showcase";
 import { showcaseConfig } from "@/registry/blocks/showcase/config";
 import { Simple } from "@/registry/blocks/simple";
 import { simpleConfig } from "@/registry/blocks/simple/config";
+import { Speaker } from "@/registry/blocks/speaker";
+import { speakerConfig } from "@/registry/blocks/speaker/config";
 import { Stat } from "@/registry/blocks/stat";
 import { statConfig } from "@/registry/blocks/stat/config";
 import { Terminal } from "@/registry/blocks/terminal";
@@ -146,6 +148,7 @@ const registry: Record<string, RegistryEntry> = {
   showcase: { Component: Showcase, config: showcaseConfig },
   simple: { Component: Simple, config: simpleConfig },
   sparkline: { Component: SparklineDemo, config: sparklineDemoConfig },
+  speaker: { Component: Speaker, config: speakerConfig },
   "star-rating": { Component: StarRatingDemo, config: starRatingDemoConfig },
   stat: { Component: Stat, config: statConfig },
   terminal: { Component: Terminal, config: terminalConfig },
