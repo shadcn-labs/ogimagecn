@@ -48,10 +48,14 @@ export const Speaker = ({
           background="rgba(56,189,248,0.15)"
           borderColor="rgba(56,189,248,0.4)"
           color="#38bdf8"
-          style={{ flexShrink: 0 }}
+          style={{ flexShrink: 0, maxWidth: "60%" }}
           uppercase
         >
-          {label}
+          <div
+            style={{ display: "block", lineClamp: 1, wordBreak: "break-word" }}
+          >
+            {label}
+          </div>
         </Badge>
         <div
           style={{
