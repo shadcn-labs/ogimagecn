@@ -574,14 +574,30 @@
         "https://ogimagecn.com/r/avatar.json",
         "https://ogimagecn.com/r/badge.json"
       ],
-      "categories": [
-        "product"
-      ],
+      "categories": ["product"],
       "files": [
         {
           "path": "registry/blocks/community-ama/index.tsx",
           "type": "registry:component",
           "target": "components/og/community-ama.tsx"
+        }
+      ]
+    },
+    {
+      "name": "panel",
+      "type": "registry:block",
+      "title": "Panel",
+      "description": "A panel discussion Open Graph image with a label, title, overlapping speaker avatars, and a names line.",
+      "registryDependencies": [
+        "https://ogimagecn.com/r/avatar-group.json",
+        "https://ogimagecn.com/r/badge.json"
+      ],
+      "categories": ["product"],
+      "files": [
+        {
+          "path": "registry/blocks/panel/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/panel.tsx"
         }
       ]
     }
