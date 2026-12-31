@@ -13,6 +13,7 @@
     "sparkline",
     "star-rating",
     "terminal-frame",
-    "waveform"
+    "waveform",
+    "window-chrome"
   ]
 }
