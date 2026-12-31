@@ -1,0 +1,75 @@
+---
+title: Website Template
+description: A website template showcase Open Graph image with a browser mock, template name, description, and stack chips.
+---
+
+<ComponentPreview hideCode name="website-template" />
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ogimagecn/website-template
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="badge" title="components/og/badge.tsx" />
+
+<ComponentSource name="window-chrome" title="components/og/window-chrome.tsx" />
+
+<ComponentSource name="website-template" title="components/og/website-template.tsx" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import { ImageResponse } from "next/og";
+
+import { WebsiteTemplate } from "@/components/og/website-template";
+```
+
+```tsx
+export function GET() {
+  return new ImageResponse(
+    <WebsiteTemplate
+      name="Nimbus Starter"
+      description="A minimal starter for SaaS landing pages, docs, and blogs."
+      url="nimbus-starter.vercel.app"
+      stack={["Next.js", "TypeScript", "Tailwind CSS"]}
+    />,
+    { width: 1200, height: 630 }
+  );
+}
+```
+
+## API Reference
+
+### WebsiteTemplate
+
+| Prop          | Type       |
+| ------------- | ---------- |
+| `name`        | `string`   |
+| `description` | `string`   |
+| `url`         | `string`   |
+| `stack`       | `string[]` |
