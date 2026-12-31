@@ -8,6 +8,8 @@ import { Editorial } from "@/registry/blocks/editorial";
 import { editorialConfig } from "@/registry/blocks/editorial/config";
 import { Event } from "@/registry/blocks/event";
 import { eventConfig } from "@/registry/blocks/event/config";
+import { GiftGuide } from "@/registry/blocks/gift-guide";
+import { giftGuideConfig } from "@/registry/blocks/gift-guide/config";
 import { Grid } from "@/registry/blocks/grid";
 import { gridConfig } from "@/registry/blocks/grid/config";
 import { Logo } from "@/registry/blocks/logo";
@@ -107,6 +109,7 @@ const registry: Record<string, RegistryEntry> = {
   divider: { Component: DividerDemo, config: dividerDemoConfig },
   editorial: { Component: Editorial, config: editorialConfig },
   event: { Component: Event, config: eventConfig },
+  "gift-guide": { Component: GiftGuide, config: giftGuideConfig },
   grid: { Component: Grid, config: gridConfig },
   "grid-lines": { Component: GridLinesDemo, config: gridLinesDemoConfig },
   logo: { Component: Logo, config: logoConfig },

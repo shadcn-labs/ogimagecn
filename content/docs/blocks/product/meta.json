@@ -1,10 +1,11 @@
 {
   "title": "Product",
   "pages": [
-    "index",
     "changelog",
     "community-ama",
     "event",
+    "gift-guide",
+    "index",
     "logo",
     "product",
     "showcase",
