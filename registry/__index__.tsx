@@ -16,6 +16,8 @@ import { MinimalBrand } from "@/registry/blocks/minimal-brand";
 import { minimalBrandConfig } from "@/registry/blocks/minimal-brand/config";
 import { Owner } from "@/registry/blocks/owner";
 import { ownerConfig } from "@/registry/blocks/owner/config";
+import { Panel } from "@/registry/blocks/panel";
+import { panelConfig } from "@/registry/blocks/panel/config";
 import { Photo } from "@/registry/blocks/photo";
 import { photoConfig } from "@/registry/blocks/photo/config";
 import { Product } from "@/registry/blocks/product";
@@ -112,6 +114,7 @@ const registry: Record<string, RegistryEntry> = {
   logo: { Component: Logo, config: logoConfig },
   "minimal-brand": { Component: MinimalBrand, config: minimalBrandConfig },
   owner: { Component: Owner, config: ownerConfig },
+  panel: { Component: Panel, config: panelConfig },
   photo: { Component: Photo, config: photoConfig },
   product: { Component: Product, config: productConfig },
   profile: { Component: Profile, config: profileConfig },

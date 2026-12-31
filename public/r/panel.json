@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "panel",
+  "title": "Panel",
+  "description": "A panel discussion Open Graph image with a label, title, overlapping speaker avatars, and a names line.",
+  "registryDependencies": [
+    "https://ogimagecn.com/r/avatar-group.json",
+    "https://ogimagecn.com/r/badge.json"
+  ],
+  "files": [
+    {
+      "path": "registry/blocks/panel/index.tsx",
+      "content": "import { AvatarGroup } from \"@/components/og/avatar-group\";\nimport { Badge } from \"@/components/og/badge\";\n\nexport interface PanelProps {\n  label: string;\n  title: string;\n  names: string[];\n  brand: string;\n  images?: string[];\n}\n\nexport const Panel = ({\n  label,\n  title,\n  names,\n  brand,\n  images = [],\n}: PanelProps) => {\n  const panelists = names.join(\" · \");\n\n  return (\n    <div\n      style={{\n        backgroundColor: \"#09090b\",\n        backgroundImage:\n          \"radial-gradient(circle at 12% 0%, rgba(139,92,246,0.24), transparent 52%)\",\n        color: \"#fafafa\",\n        display: \"flex\",\n        flexDirection: \"column\",\n        height: \"100%\",\n        justifyContent: \"space-between\",\n        padding: \"80px\",\n        width: \"100%\",\n      }}\n    >\n      <div\n        style={{\n          alignItems: \"center\",\n          display: \"flex\",\n          justifyContent: \"space-between\",\n        }}\n      >\n        <Badge\n          background=\"rgba(139,92,246,0.16)\"\n          borderColor=\"rgba(167,139,250,0.4)\"\n          color=\"#c4b5fd\"\n          uppercase\n        >\n          <div\n            style={{\n              backgroundColor: \"#a78bfa\",\n              borderRadius: \"999px\",\n              height: \"12px\",\n              width: \"12px\",\n            }}\n          />\n          {label}\n        </Badge>\n        <div\n          style={{\n            color: \"#a1a1aa\",\n            display: \"flex\",\n            fontSize: \"28px\",\n            fontWeight: 600,\n          }}\n        >\n          {brand}\n        </div>\n      </div>\n\n      <div\n        style={{\n          display: \"block\",\n          fontSize: title.length > 48 ? 64 : 80,\n          fontWeight: 700,\n          letterSpacing: \"-0.035em\",\n          lineClamp: 3,\n          lineHeight: 1.04,\n          maxWidth: \"1020px\",\n          wordBreak: \"break-word\",\n        }}\n      >\n        {title}\n      </div>\n\n      <div style={{ alignItems: \"center\", display: \"flex\", gap: \"28px\" }}>\n        <AvatarGroup\n          max={3}\n          names={names}\n          ringColor=\"#09090b\"\n          size={88}\n          srcs={images}\n        />\n        {panelists ? (\n          <div\n            style={{\n              backgroundColor: \"rgba(250,250,250,0.16)\",\n              display: \"flex\",\n              height: \"56px\",\n              width: \"1px\",\n            }}\n          />\n        ) : null}\n        {panelists ? (\n          <div\n            style={{\n              color: \"#f4f4f5\",\n              display: \"block\",\n              fontSize: \"30px\",\n              fontWeight: 600,\n              lineClamp: 2,\n              lineHeight: 1.3,\n              wordBreak: \"break-word\",\n            }}\n          >\n            {panelists}\n          </div>\n        ) : null}\n      </div>\n    </div>\n  );\n};\n",
+      "type": "registry:component",
+      "target": "components/og/panel.tsx"
+    }
+  ],
+  "categories": [
+    "product"
+  ],
+  "type": "registry:block"
+}
