@@ -48,6 +48,8 @@ import { Stat } from "@/registry/blocks/stat";
 import { statConfig } from "@/registry/blocks/stat/config";
 import { Terminal } from "@/registry/blocks/terminal";
 import { terminalConfig } from "@/registry/blocks/terminal/config";
+import { Workshop } from "@/registry/blocks/workshop";
+import { workshopConfig } from "@/registry/blocks/workshop/config";
 import { AvatarDemo, avatarDemoConfig } from "@/registry/examples/avatar";
 import {
   AvatarGroupDemo,
@@ -154,6 +156,7 @@ const registry: Record<string, RegistryEntry> = {
     config: terminalFrameDemoConfig,
   },
   waveform: { Component: WaveformDemo, config: waveformDemoConfig },
+  workshop: { Component: Workshop, config: workshopConfig },
 };
 
 export default registry;

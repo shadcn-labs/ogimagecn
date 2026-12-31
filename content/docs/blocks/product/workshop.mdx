@@ -1,0 +1,78 @@
+---
+title: Workshop
+description: A workshop Open Graph image with a brand row, large title, seat and level chips, and a date footer.
+---
+
+<ComponentPreview hideCode name="workshop" />
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ogimagecn/workshop
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="badge" title="components/og/badge.tsx" />
+
+<ComponentSource name="brand-mark" title="components/og/brand-mark.tsx" />
+
+<ComponentSource name="workshop" title="components/og/workshop.tsx" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import { ImageResponse } from "next/og";
+
+import { Workshop } from "@/components/og/workshop";
+```
+
+```tsx
+export function GET() {
+  return new ImageResponse(
+    <Workshop
+      brand="ogimagecn"
+      title="Hands-on workshop: OG images from scratch"
+      seats="8 seats left"
+      level="Beginner"
+      date="Sat, Jun 14 · 10:00 AM PT"
+    />,
+    { width: 1200, height: 630 }
+  );
+}
+```
+
+## API Reference
+
+### Workshop
+
+| Prop    | Type     |
+| ------- | -------- |
+| `brand` | `string` |
+| `title` | `string` |
+| `seats` | `string` |
+| `level` | `string` |
+| `date`  | `string` |
+| `logo`  | `string` |

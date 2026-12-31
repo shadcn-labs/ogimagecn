@@ -582,6 +582,24 @@
           "target": "components/og/community-ama.tsx"
         }
       ]
+    },
+    {
+      "name": "workshop",
+      "type": "registry:block",
+      "title": "Workshop",
+      "description": "A workshop Open Graph image with a brand row, large title, seat and level chips, and a date footer.",
+      "registryDependencies": [
+        "https://ogimagecn.com/r/badge.json",
+        "https://ogimagecn.com/r/brand-mark.json"
+      ],
+      "categories": ["product"],
+      "files": [
+        {
+          "path": "registry/blocks/workshop/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/workshop.tsx"
+        }
+      ]
     }
   ]
 }
