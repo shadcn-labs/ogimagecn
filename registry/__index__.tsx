@@ -79,6 +79,7 @@ import {
   StarRatingDemo,
   starRatingDemoConfig,
 } from "@/registry/examples/star-rating";
+import { StatRowDemo, statRowDemoConfig } from "@/registry/examples/stat-row";
 import {
   TerminalFrameDemo,
   terminalFrameDemoConfig,
@@ -147,6 +148,7 @@ const registry: Record<string, RegistryEntry> = {
   simple: { Component: Simple, config: simpleConfig },
   sparkline: { Component: SparklineDemo, config: sparklineDemoConfig },
   "star-rating": { Component: StarRatingDemo, config: starRatingDemoConfig },
+  "stat-row": { Component: StatRowDemo, config: statRowDemoConfig },
   stat: { Component: Stat, config: statConfig },
   terminal: { Component: Terminal, config: terminalConfig },
   "terminal-frame": {

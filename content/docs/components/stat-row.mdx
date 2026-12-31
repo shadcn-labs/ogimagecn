@@ -1,0 +1,67 @@
+---
+title: Stat Row
+description: A horizontal row of label/value metrics with optional vertical dividers.
+---
+
+<ComponentPreview name="stat-row" hideCode />
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ogimagecn/stat-row
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="stat-row" title="components/og/stat-row.tsx" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import { StatRow } from "@/components/og/stat-row";
+```
+
+```tsx
+<StatRow
+  divider
+  stats={[
+    { label: "Stars", value: "14.2k" },
+    { label: "Contributors", value: "128" },
+    { label: "Downloads / mo", value: "420k" },
+  ]}
+/>
+```
+
+## API Reference
+
+| Prop           | Type                              | Default                    |
+| -------------- | --------------------------------- | -------------------------- |
+| `stats`        | `{ label: string; value: string }[]` | —                       |
+| `divider`      | `boolean`                         | `false`                    |
+| `columns`      | `number`                          | `stats.length`             |
+| `color`        | `string`                          | `"#fafafa"`                |
+| `labelColor`   | `string`                          | `"#a1a1aa"`                |
+| `dividerColor` | `string`                          | `"rgba(250,250,250,0.14)"` |
+| `style`        | `CSSProperties`                   | —                          |
