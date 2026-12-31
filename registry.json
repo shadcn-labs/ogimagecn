@@ -582,6 +582,21 @@
           "target": "components/og/community-ama.tsx"
         }
       ]
+    },
+    {
+      "name": "gift-guide",
+      "type": "registry:block",
+      "title": "Gift Guide",
+      "description": "A gift guide Open Graph image with a title, price-range chip, and three gift tiles.",
+      "registryDependencies": ["https://ogimagecn.com/r/badge.json"],
+      "categories": ["product"],
+      "files": [
+        {
+          "path": "registry/blocks/gift-guide/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/gift-guide.tsx"
+        }
+      ]
     }
   ]
 }

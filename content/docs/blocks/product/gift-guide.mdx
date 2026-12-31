@@ -1,0 +1,77 @@
+---
+title: Gift Guide
+description: A gift guide Open Graph image with an uppercase eyebrow, price-range chip, title, and three numbered gift tiles.
+---
+
+<ComponentPreview hideCode name="gift-guide" />
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ogimagecn/gift-guide
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="badge" title="components/og/badge.tsx" />
+
+<ComponentSource name="gift-guide" title="components/og/gift-guide.tsx" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import { ImageResponse } from "next/og";
+
+import { GiftGuide } from "@/components/og/gift-guide";
+```
+
+```tsx
+export function GET() {
+  return new ImageResponse(
+    <GiftGuide
+      eyebrow="Gift Guide"
+      title="Gifts they will actually use"
+      priceRange="$25 – $250"
+      gifts={[
+        "Noise-cancelling headphones",
+        "Pour-over coffee set",
+        "Merino wool throw",
+      ]}
+    />,
+    { width: 1200, height: 630 }
+  );
+}
+```
+
+## API Reference
+
+### GiftGuide
+
+| Prop         | Type       |
+| ------------ | ---------- |
+| `eyebrow`    | `string`   |
+| `title`      | `string`   |
+| `priceRange` | `string`   |
+| `gifts`      | `string[]` |
