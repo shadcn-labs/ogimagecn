@@ -1,3 +1,5 @@
+import { AnnualReport } from "@/registry/blocks/annual-report";
+import { annualReportConfig } from "@/registry/blocks/annual-report/config";
 import { Blog } from "@/registry/blocks/blog";
 import { blogConfig } from "@/registry/blocks/blog/config";
 import { Changelog } from "@/registry/blocks/changelog";
@@ -96,6 +98,10 @@ export interface RegistryEntry {
 
 // Keys are registry item names: blocks render themselves, components render a demo.
 const registry: Record<string, RegistryEntry> = {
+  "annual-report": {
+    Component: AnnualReport,
+    config: annualReportConfig,
+  },
   avatar: { Component: AvatarDemo, config: avatarDemoConfig },
   "avatar-group": { Component: AvatarGroupDemo, config: avatarGroupDemoConfig },
   badge: { Component: BadgeDemo, config: badgeDemoConfig },

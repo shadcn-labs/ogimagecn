@@ -197,6 +197,21 @@
       ]
     },
     {
+      "name": "annual-report",
+      "type": "registry:block",
+      "title": "Annual Report",
+      "description": "An annual report Open Graph image with a year tile, headline, summary, and stat chips.",
+      "registryDependencies": ["https://ogimagecn.com/r/badge.json"],
+      "categories": ["data"],
+      "files": [
+        {
+          "path": "registry/blocks/annual-report/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/annual-report.tsx"
+        }
+      ]
+    },
+    {
       "name": "blog",
       "type": "registry:block",
       "title": "Blog",
