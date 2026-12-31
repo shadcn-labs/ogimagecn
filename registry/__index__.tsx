@@ -48,6 +48,8 @@ import { Stat } from "@/registry/blocks/stat";
 import { statConfig } from "@/registry/blocks/stat/config";
 import { Terminal } from "@/registry/blocks/terminal";
 import { terminalConfig } from "@/registry/blocks/terminal/config";
+import { WebsiteTemplate } from "@/registry/blocks/website-template";
+import { websiteTemplateConfig } from "@/registry/blocks/website-template/config";
 import { AvatarDemo, avatarDemoConfig } from "@/registry/examples/avatar";
 import {
   AvatarGroupDemo,
@@ -158,6 +160,10 @@ const registry: Record<string, RegistryEntry> = {
     config: terminalFrameDemoConfig,
   },
   waveform: { Component: WaveformDemo, config: waveformDemoConfig },
+  "website-template": {
+    Component: WebsiteTemplate,
+    config: websiteTemplateConfig,
+  },
   "window-chrome": {
     Component: WindowChromeDemo,
     config: windowChromeDemoConfig,
