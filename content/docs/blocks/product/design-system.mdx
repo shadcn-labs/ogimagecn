@@ -1,0 +1,78 @@
+---
+title: Design System
+description: A design-system Open Graph image with a color swatch row, a component panel, and a version pill.
+---
+
+<ComponentPreview hideCode name="design-system" />
+
+## Installation
+
+<CodeTabs>
+
+<TabsList>
+  <TabsTrigger value="cli">Command</TabsTrigger>
+  <TabsTrigger value="manual">Manual</TabsTrigger>
+</TabsList>
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ogimagecn/design-system
+```
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Copy and paste the following code into your project.</Step>
+
+<ComponentSource name="badge" title="components/og/badge.tsx" />
+
+<ComponentSource name="brand-mark" title="components/og/brand-mark.tsx" />
+
+<ComponentSource name="design-system" title="components/og/design-system.tsx" />
+
+<Step>Update the import paths to match your project setup.</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import { ImageResponse } from "next/og";
+
+import { DesignSystem } from "@/components/og/design-system";
+```
+
+```tsx
+export function GET() {
+  return new ImageResponse(
+    <DesignSystem
+      colors={["#fafafa", "#a1a1aa", "#6366f1", "#22d3ee", "#34d399"]}
+      description="Tokens, components, and patterns for every surface."
+      title="Design System"
+      version="v2.0"
+      brand="ogimagecn"
+    />,
+    { width: 1200, height: 630 }
+  );
+}
+```
+
+## API Reference
+
+### DesignSystem
+
+| Prop          | Type       |
+| ------------- | ---------- |
+| `title`       | `string`   |
+| `description` | `string`   |
+| `version`     | `string`   |
+| `colors`      | `string[]` |
+| `brand`       | `string`   |
+| `logo`        | `string`   |

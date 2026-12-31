@@ -234,6 +234,24 @@
       ]
     },
     {
+      "name": "design-system",
+      "type": "registry:block",
+      "title": "Design System",
+      "description": "A design-system Open Graph image with a color swatch row, a component panel, and a version pill.",
+      "registryDependencies": [
+        "https://ogimagecn.com/r/badge.json",
+        "https://ogimagecn.com/r/brand-mark.json"
+      ],
+      "categories": ["product"],
+      "files": [
+        {
+          "path": "registry/blocks/design-system/index.tsx",
+          "type": "registry:component",
+          "target": "components/og/design-system.tsx"
+        }
+      ]
+    },
+    {
       "name": "quote",
       "type": "registry:block",
       "title": "Quote",
